@@ -1,0 +1,2 @@
+# word-Japanese
+word-Japanese
